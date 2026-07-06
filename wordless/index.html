@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wordless — zgadnij kolory</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>Wordless</h1>
+      <p class="subtitle">Odgadnij tajną sekwencję 4 kolorów w 6 próbach.</p>
+    </header>
+
+    <div class="board" id="board"></div>
+
+    <div class="palette" id="palette"></div>
+
+    <div class="controls">
+      <button id="undoBtn" class="btn secondary">Cofnij</button>
+      <button id="submitBtn" class="btn primary" disabled>Sprawdź</button>
+    </div>
+
+    <div class="message" id="message"></div>
+
+    <button id="newGameBtn" class="btn newgame">Nowa gra</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
